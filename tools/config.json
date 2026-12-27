@@ -1,0 +1,33 @@
+{
+ "n": 4879,
+ "name": "Clothing Upcycling Curator",
+ "function": "clothing upcycling curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#e9c46a",
+ "layout": "vitrine",
+ "port": 48790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (upcycled garments)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 30 a28 28 0 0 1 40 -8 M84 90 a28 28 0 0 1 -40 8\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M78 14 v14 h-14 M42 106 V92 h14\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"#e9c46a\"/></svg>"
+}
